@@ -1,0 +1,8 @@
+{
+  "name": "Remix Praça do Cunene",
+  "description": "Mercado digital do Cunene para publicar produtos sem conta e gerar links diretos de pagamento em Ondjiva, Xangongo, Cahama e Cuanhama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
